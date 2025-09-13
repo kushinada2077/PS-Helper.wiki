@@ -54,7 +54,7 @@ https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world?hl
 
 どちらの方法を選択するにせよ、まずはコードが入力される要素を見つける必要があるので、デベロッパーツールを開きます。
 
-<img width="100%" alt="4061818503" src="https://github.com/user-attachments/assets/48fdff35-36c8-4a79-aa32-ca0ef50d6973" />
+<img width="100%" alt="4061818503" src="https://github.com/user-attachments/assets/7df5bf23-8c31-4b8d-a0db-b172cbf8fa80" />
 
 コードを貼り付けてみると、完了した瞬間に一行ずつ`div`が生成され、それぞれの要素に文字列が格納されるのが分かります。おそらく、そのように動作するイベントリスナーが登録されているのでしょう。
 そのため、2番目の方法（ペースト完了後）を使うには、親要素を`forEach`でループさせながら、`textContent`に`freopen`が含まれる子要素を見つけ出す必要があります。しかし、全ての要素をループさせるよりは、1番目の方法（ペーストする際）の方が効率的だと判断しました。
@@ -97,7 +97,7 @@ int main() {
 
 このような形になってしまうでしょう。一度、確認してみましょう。
 
-<img src="https://github.com/user-attachments/assets/6dab56de-b441-4ce5-a9ce-b38f28184d33" alt="4061818504" width="100%" />
+<img src="https://github.com/user-attachments/assets/7cbc28f7-8677-47d2-a1aa-3ff96a9f4853" alt="4061818504" width="100%" />
 
 やはり予想通りでした。解決策を考えたところ、2つの方法が思い浮かびました。
 
@@ -126,7 +126,7 @@ https://stackoverflow.com/questions/35070496/can-i-remove-event-listeners-with-a
 
 以上の理由から、最終的にコードを次のように修正しました。
 
-<img src="https://github.com/user-attachments/assets/49a85316-5e33-4bc0-b633-8335cdf7968d" alt="2600854971" width="100%" />
+<img src="https://github.com/user-attachments/assets/7563d41e-fbc7-49c3-8999-e1c93ed5a0ee" alt="2600854971" width="100%" />
 
 うまく動きました！
 
